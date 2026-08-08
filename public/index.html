@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kshare | Local File Share</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero-card">
+      <div>
+        <p class="eyebrow">Kshare</p>
+        <h1>Instant local file transfer</h1>
+        <p>Share files between devices on the same Wi-Fi or LAN without using the internet. Scan the QR code or use the network URL to connect from a phone.</p>
+      </div>
+      <div class="status-panel">
+        <p class="status-label">Server status</p>
+        <p id="server-url" class="status-value">Loading network address...</p>
+      </div>
+    </header>
+
+    <section class="upload-card">
+      <div class="file-drop-zone" id="dropZone">
+        <div class="drop-inner">
+          <span class="drop-emoji">📤</span>
+          <h2>Drop files here</h2>
+          <p>or click to choose up to 1GB per file</p>
+        </div>
+      </div>
+      <input type="file" id="fileInput" hidden />
+      <div class="upload-meta">
+        <div id="uploadMessage" class="upload-message">Select a file to upload.</div>
+        <div class="progress-bar" id="progressBarContainer" aria-hidden="true">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="files-card">
+      <div class="section-header">
+        <div>
+          <h2>Available files</h2>
+          <p>Files currently available on this device for download.</p>
+        </div>
+        <button id="refreshButton" class="button-secondary">Refresh</button>
+      </div>
+      <div id="filesList" class="files-list"></div>
+      <div id="emptyState" class="empty-state">No files yet. Upload one to get started.</div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
