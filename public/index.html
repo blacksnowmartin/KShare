@@ -9,13 +9,16 @@
 <body>
   <div class="app-shell">
     <header class="hero-card">
-      <div>
+      <div class="hero-copy">
         <p class="eyebrow">Kshare</p>
         <h1>Instant local file transfer</h1>
-        <p>Share files between devices on the same Wi-Fi or LAN without using the internet. Scan the QR code or use the network URL to connect from a phone.</p>
+        <p>Share files between devices on the same Wi‑Fi or LAN without using the internet. Scan the QR code or use the network URL to connect from a phone.</p>
       </div>
-      <div class="status-panel">
-        <p class="status-label">Server status</p>
+      <div class="status-panel" aria-live="polite">
+        <div class="status-row">
+          <span class="status-dot"></span>
+          <p class="status-label">Server online</p>
+        </div>
         <p id="server-url" class="status-value">Loading network address...</p>
       </div>
     </header>
